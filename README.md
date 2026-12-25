@@ -1,6 +1,6 @@
 # Sort
 
-Select one or more files in Finder, press **⌃⇧Z**, and pick a folder. Sort lives in the Mac menu bar. It can also capture selected text, links and screenshots.
+Select files or folders in Finder, press **⌃⇧Z**, and pick a folder. Sort lives in the Mac menu bar. It can also capture selected text, links and screenshots.
 
 **[Download Sort for macOS](https://github.com/il-figlio/sort/releases/latest)** · macOS 15 or later · Apple silicon and Intel
 
@@ -26,6 +26,8 @@ Choose up to eight destinations in Settings → Dial. In General, choose a surfa
 | ![Titanium dial](media/titanium.png) | ![Porcelain dial](media/porcelain.png) |
 | **Graphite** | **Vellum** |
 | ![Graphite dial](media/graphite.png) | ![Vellum dial](media/vellum.png) |
+
+Folders and archives move whole. An optional Trash destination uses the system Trash. Sort never replaces an existing file, and checks every byte before it removes an original from another disk.
 
 These previews use sample data. Plain and Classic are also available.
 
